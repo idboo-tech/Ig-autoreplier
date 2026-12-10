@@ -1,6 +1,6 @@
 # FREE DROP #__: Skull and Bones
 
-**Type:** FREE DROP · **Post:** Thu 10 Dec, 17:05 (after Epic's drop) · **Length:** ~30 s
+**Type:** FREE DROP · **Post:** Thu 10 Dec, 17:05 (after Epic's drop) · **Length:** ~15 s
 
 ## Facts (checked 10 Dec 2026)
 
@@ -24,30 +24,19 @@
 **① HOOK**: cold open on a Kraken tentacle rising behind a ship, you pop in at 0.8 s
 > **Kraken** قد العمارة… وعندك **3 بابورات** باش تهبطو للقاع. و**فابور**.
 
-**② YOU'RE A PIRATE**: sailing at sunset, crew singing on deck (keep the shanty audio up for 1 s)
-> فـ**Skull and Bones** نتا قرصان فالمحيط الهندي… والبحارة ديالك **كيغنيو** وانتا كتسوق.
+**② THE GAME**: 3 fast cuts: convoy hit → fort bombarded → boarding
+> فـ**Skull and Bones** نتا قرصان: كتسرق **القوافل**، كتضرب **القلاع** بالمدافع… وكتطلع للبابورات **وكتديهم**.
 
-**③ WHAT YOU DO**: 3 fast cuts with chips 1-2-3: convoy hit → fort bombarded → boarding
-> كتشد **القوافل** وكتسرق السلعة… كتضرب **القلاع** بالمدافع… وملي كيطيح البابور؟ كتطلع ليه… **وكتديه**.
+**③ FRIENDS**: your ship next to 2 friends' ships
+> العب بوحدك… ولا مع **جوج صحاب**.
 
-**④ FRIENDS**: 3 ships sailing together, then a big world event with many ships
-> العب بوحدك، ولا جيب **جوج صحاب**… ولا تجمعو **20 لاعب** على بوس واحد.
-
-**⑤ DELUXE + PRICE**: the 3 Deluxe ships one by one, then the deal card, price struck → FREE
-> والنسخة **Deluxe** كتعطيك 3 بابورات واجدين للحرب. عادة بـ**40 دولار**… دابا **فابور** حتى **17 دجنبر**.
-
-**⑥ CTA**
-> كتب **free** ونصيفط ليك الرابط. ومن 17 دجنبر؟ Epic غادي تبدا تعطي ألعاب **مخبيين**… دير **follow**.
-
-### Optional line
-- After ④, for the new season: «وهاد الشهر زادو **بوسات ديال البرق**… وبابور جديد كبير.»
+**④ PRICE + CTA**: deal card, price struck → FREE
+> عادة بـ**40 دولار**، دابا **فابور** حتى **17 دجنبر**. كتب **free** ونصيفط ليك الرابط.
 
 ## Clips to record after 17:00
 1. Kraken or a sea monster (2 s). It comes later in the game, so if you can't reach it today, use Ubisoft's official trailer footage and put "trailer" small in the corner.
-2. Sailing with the crew singing (2 s)
-3. Hitting a convoy, bombarding a fort, a boarding animation (1.5 s each)
-4. Your ship next to 2 friends', or any big multiplayer event (2 s)
-5. The 3 Deluxe ships in the shipwright menu (1 s each)
+2. Hitting a convoy, bombarding a fort, a boarding animation (1.5 s each)
+3. Your ship next to 2 friends', or any big multiplayer event (2 s)
 
 ## Hook options
 - **A. Kraken (in the script):** the tentacle is the first frame, no talking for 0.8 s.
